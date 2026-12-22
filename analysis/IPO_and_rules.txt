@@ -1,0 +1,66 @@
+Group 27, Day Cohort
+Case 17, Version E: Landlord Water Bill
+Presented by: Ssenyondwa Godfrey Treasure (VU-BSF-2607-3233-DAY)
+Role: Problem Analyst
+
+INPUT, PROCESS, OUTPUT (IPO)
+
+INPUT
+1. water_used (int) - Whole number of cubic metres used, from 0 to 500.
+2. sewer (int) - Sewer connection code, where 1 = Yes and 0 = No.
+
+PROCESS
+1. Check water_used: must be from 0 to 500. If not, reject and mention "water used" in the message.
+2. Check sewer: must be 0 or 1. If not, reject and mention "sewer" in the message.
+3. Choose the flat rate from the band:
+   0 to 10 m3 = 2500 UGX per m3
+   11 to 30 m3 = 3000 UGX per m3
+   31 to 500 m3 = 3500 UGX per m3
+4. Calculate the charges:
+   water_charge = water_used * rate
+   sewer_surcharge = water_charge * 20 / 100 * sewer
+   total_bill = water_charge + sewer_surcharge
+
+OUTPUT
+If inputs are valid: print the water bill slip showing water used (m3), rate per m3 (UGX), water charge (UGX), sewer surcharge (UGX), and total bill (UGX).
+If an input is invalid: print a clear error message naming the invalid input, and do not print a bill slip.
+
+WHY BOTH INPUTS ARE INT
+
+water_used (int): Every test-data value is a whole number of cubic metres, the bands are whole-number ranges (0-10, 11-30, 31-500), and UGX has no cents. Using int prevents decimals from falling between bands and avoids rounding errors.
+
+sewer (int): It is read with %d, can be checked directly against 0 or 1, and can be used directly in the surcharge formula (multiplying by 0 gives 0). Using char would store ASCII codes (48 or 49) instead of 0 and 1.
+
+CONSTANTS FOR CODERS
+
+MIN_WATER = 0
+MAX_WATER = 500
+BAND1_MAX = 10
+BAND2_MAX = 30
+BAND1_RATE = 2500
+BAND2_RATE = 3000
+BAND3_RATE = 3500
+SEWER_PCT = 20
+
+RULES FOR CASE 17, VERSION E
+
+1. Input order: read water_used first, then sewer.
+2. Flat-rate bands (not progressive): the band of the total water used sets the rate for every cubic metre. For example, 30 m3 is charged at 3000 UGX for all 30 m3.
+3. Band boundaries:
+   0 to 10 m3: 2500 UGX per m3
+   11 to 30 m3: 3000 UGX per m3
+   31 to 500 m3: 3500 UGX per m3
+   Important cutoffs to check: 0, 10, 11, 30, 31, and 500.
+4. Sewer surcharge: if sewer is 1, add 20% of the water charge. If sewer is 0, surcharge is 0.
+   Max water_charge = 500 * 3500 = 1,750,000.
+   Max numerator = 1,750,000 * 20 = 35,000,000 (safe in a 32-bit int).
+5. Validation: validate both inputs before doing any bill calculation. Reject negative water_used or values above 500 with a message naming "water used". Reject any sewer value other than 0 or 1 with a message naming "sewer". Do not print a bill slip on invalid input.
+
+HAND TRACE (ROW 3)
+
+Input: water_used = 30, sewer = 1
+Band: 11 to 30 m3, so rate = 3000 UGX per m3
+Water charge: 30 * 3000 = 90,000 UGX
+Sewer surcharge: 90,000 * 20 / 100 * 1 = 18,000 UGX
+Total bill: 90,000 + 18,000 = 108,000 UGX
+
