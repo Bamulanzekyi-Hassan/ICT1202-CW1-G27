@@ -1,0 +1,42 @@
+# PSEUDOCODE: LANDLORD WATER BILLING SYSTEM
+
+	text
+START
+
+    DECLARE water_used, sewer AS INTEGER
+    DECLARE rate, water_charge AS INTEGER
+    DECLARE sewer_surcharge, total_bill AS INTEGER
+
+    CONSTANT MIN_WATER = 0
+    CONSTANT MAX_WATER = 500
+    CONSTANT BAND1_MAX = 10
+    CONSTANT BAND2_MAX = 30
+    CONSTANT BAND1_RATE = 2500
+    CONSTANT BAND2_RATE = 3000
+    CONSTANT BAND3_RATE = 3500
+    CONSTANT SEWER_PCT = 20
+
+    OUTPUT "LANDLORD WATER BILLING SYSTEM"
+    OUTPUT "GROUP 27 - CASE 17, VERSION E"
+
+    INPUT water_used
+
+    IF water_used < MIN_WATER OR water_used > MAX_WATER THEN
+        OUTPUT "Invalid water used. Enter a value from 0 to 500."
+        END
+    END IF
+
+    INPUT sewer
+
+    IF sewer != 0 AND sewer != 1 THEN
+        OUTPUT "Invalid sewer connection code. Enter 0 or 1."
+        END
+    END IF
+
+    IF water_used <= BAND1_MAX THEN
+        rate = BAND1_RATE
+    ELSE IF water_used <= BAND2_MAX THEN
+        rate = BAND2_RATE
+    ELSE
+
+END
