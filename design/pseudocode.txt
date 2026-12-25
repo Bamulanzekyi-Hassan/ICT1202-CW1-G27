@@ -40,3 +40,24 @@ START
     ELSE
 
 END
+
+
+
+
+rate = BAND3_RATE
+    END IF
+
+    water_charge = water_used * rate
+
+    sewer_surcharge = water_charge * SEWER_PCT / 100 * sewer
+
+    total_bill = water_charge + sewer_surcharge
+
+    OUTPUT "========== WATER BILL SLIP =========="
+    OUTPUT "Water Used: ", water_used, " m3"
+    OUTPUT "Rate per m3: UGX ", rate
+    OUTPUT "Water Charge: UGX ", water_charge
+    OUTPUT "Sewer Surcharge: UGX ", sewer_surcharge
+    OUTPUT "-------------------------------------"
+    OUTPUT "TOTAL BILL: UGX ", total_bill
+    OUTPUT "====================================="
