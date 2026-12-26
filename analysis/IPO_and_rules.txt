@@ -54,7 +54,9 @@ RULES FOR CASE 17, VERSION E
 4. Sewer surcharge: if sewer is 1, add 20% of the water charge. If sewer is 0, surcharge is 0.
    Max water_charge = 500 * 3500 = 1,750,000.
    Max numerator = 1,750,000 * 20 = 35,000,000 (safe in a 32-bit int).
-5. Validation: validate both inputs before doing any bill calculation. Reject negative water_used or values above 500 with a message naming "water used". Reject any sewer value other than 0 or 1 with a message naming "sewer". Do not print a bill slip on invalid input.
+5. Validation
+If water_used is not from 0 to 500, reject with: "Invalid water used. Enter a value from 0 to 500."
+If sewer is not 0 or 1, reject with: "Invalid sewer connection code. Enter 0 or 1."
 
 HAND TRACE (ROW 3)
 
