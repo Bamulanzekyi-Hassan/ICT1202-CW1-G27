@@ -1,0 +1,43 @@
+
+#include <stdio.h>
+
+/* Constants */
+#define MIN_WATER 0
+#define MAX_WATER 500
+#define BAND1_MAX 10
+#define BAND2_MAX 30
+
+#define BAND1_RATE 2500
+#define BAND2_RATE 3000
+#define BAND3_RATE 3500
+
+#define SEWER_PCT 20
+
+int main(void)
+{
+    /* Variable declarations */
+    int water_used, sewer;
+    int rate, water_charge;
+    int sewer_surcharge, total_bill;
+
+    /* Display system heading */
+    printf("LANDLORD WATER BILLING SYSTEM\n");
+    printf("GROUP 27 - CASE 17, VERSION E\n");
+    printf("-------------------------------------\n");
+
+    /* Input water consumption */
+    printf("Enter water used (0 to 500 m3): ");
+
+    if (scanf("%d", &water_used) != 1)
+    {
+        printf("Invalid water used. Enter a value from 0 to 500.\n");
+        return 1;
+    }
+
+    /* Validate water consumption */
+    if (water_used < MIN_WATER || water_used > MAX_WATER)
+    {
+        printf("Invalid water used. Enter a value from 0 to 500.\n");
+        return 1;
+    }
+
