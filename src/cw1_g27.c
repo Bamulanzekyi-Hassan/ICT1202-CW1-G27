@@ -40,4 +40,19 @@ int main(void)
         printf("Invalid water used. Enter a value from 0 to 500.\n");
         return 1;
     }
+    /* Input sewer connection */
+    printf("Enter sewer connection (1 = Yes, 0 = No): ");
+
+    if (scanf("%d", &sewer) != 1)
+    {
+        printf("Invalid sewer connection code. Enter 0 or 1.\n");
+        return 1;
+    }
+
+    /* Validate sewer connection */
+    if (sewer != 0 && sewer != 1)
+    {
+        printf("Invalid sewer connection code. Enter 0 or 1.\n");
+        return 1;
+    }
 
