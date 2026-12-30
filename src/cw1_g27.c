@@ -55,4 +55,27 @@ int main(void)
         printf("Invalid sewer connection code. Enter 0 or 1.\n");
         return 1;
     }
+/* Select the water rate */
+    if (water_used <= BAND1_MAX)
+    {
+        rate = BAND1_RATE;
+    }
+    else if (water_used <= BAND2_MAX)
+    {
+        rate = BAND2_RATE;
+    }
+    else
+    {
+        rate = BAND3_RATE;
+    }
 
+    /* Calculate water charge */
+    water_charge = water_used * rate;
+
+    /* Calculate sewer surcharge */
+    sewer_surcharge = water_charge * SEWER_PCT / 100 * sewer;
+
+    /* Calculate total bill */
+    total_bill = water_charge + sewer_surcharge;
+    return 0;
+}
