@@ -1,0 +1,21 @@
+NAME: WABWIRE ISAAC
+REGNO: VU-BIT-2607-1239-DAY
+ROLE: Last C-Programming contributor
+WHAT I PRODUCED;
+/* Display water bill slip */
+    printf("\n========== WATER BILL SLIP ==========\n");
+    printf("Water Used: %d m3\n", water_used);
+    printf("Rate per m3: UGX %d\n", rate);
+    printf("Water Charge: UGX %d\n", water_charge);
+    printf("Sewer Surcharge: UGX %d\n", sewer_surcharge);
+    printf("-------------------------------------\n");
+    printf("TOTAL BILL: UGX %d\n", total_bill);
+    printf("=====================================\n");
+
+    return 0;
+}
+ My main commits and commit IDs;
+ add water bill receipt and complete program
+ adding tests
+
+ 
