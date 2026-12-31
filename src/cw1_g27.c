@@ -77,5 +77,16 @@ int main(void)
 
     /* Calculate total bill */
     total_bill = water_charge + sewer_surcharge;
+
+/* Display water bill slip */
+    printf("\n========== WATER BILL SLIP ==========\n");
+    printf("Water Used: %d m3\n", water_used);
+    printf("Rate per m3: UGX %d\n", rate);
+    printf("Water Charge: UGX %d\n", water_charge);
+    printf("Sewer Surcharge: UGX %d\n", sewer_surcharge);
+    printf("-------------------------------------\n");
+    printf("TOTAL BILL: UGX %d\n", total_bill);
+    printf("=====================================\n");
+
     return 0;
 }
