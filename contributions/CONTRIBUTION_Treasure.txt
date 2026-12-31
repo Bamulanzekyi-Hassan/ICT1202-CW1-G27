@@ -1,0 +1,20 @@
+CONTRIBUTION STATEMENT - GROUP 27 (ICT1202 CW1)
+Case 17, Version E - Landlord Water Billing System
+
+Name: Ssenyondwa Godfrey Treasure
+Reg No: VU-BSF-2607-3233-DAY
+GitHub Username: GTR-Crypto
+Role: Analysis and Testing
+
+COMMITS
+- 43fa995: Add IPO table and rules for Case 17 Version E
+- 615e747: Match validation error messages to pseudocode
+
+WHAT I DID
+1. Created analysis/IPO_and_rules.txt defining the inputs (water_used and sewer as int), flat-rate consumption bands (0-10 m3: 2500 UGX, 11-30 m3: 3000 UGX, 31-500 m3: 3500 UGX), 20% sewer surcharge, constants for the coders, and the Row 3 hand trace (30 m3, sewer = 1 -> UGX 108,000).
+2. Updated analysis/IPO_and_rules.txt to match the exact validation error messages used in design/pseudocode.txt:
+   - "Invalid water used. Enter a value from 0 to 500."
+   - "Invalid sewer connection code. Enter 0 or 1."
+3. Reviewed design/pseudocode.txt and design/flowchart.png against the analysis rules and flagged minor layout and label fixes for the group.
+4. Compiled and tested src/cw1_g27.c in Termux using Band 3 test data (water_used = 143, sewer = 1 -> TOTAL BILL: UGX 600600) and Row 3 test data (water_used = 30, sewer = 1 -> TOTAL BILL: UGX 108000). Evidence saved in tests/SSENYONDWA_GODFREY_TREASURE_test.jpg.
+
