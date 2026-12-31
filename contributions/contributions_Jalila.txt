@@ -1,0 +1,22 @@
+NAME: Jalila Hassan
+REG NUMBER: VU-BCS-2607-4359-DAY
+ROLE: SECOND CODER 
+WHAT I PRODUCED;
+I produced the input sewer connection code;
+/*Input sewer connection*/
+  printf("Enter sewer connection (1 = yes, 0 = No):")
+  if(scanf("%d", &sewer)!= 1)
+  {
+    printf("invalid sewer connection code. Enter 0  or 1.\n");
+    return 1;
+  }
+  /*Validate sewer connection*/
+  if(sewer! = 0 && sewer! = 1)
+  {
+   printf("Invalid sewer connection code.
+           Enter 0 or 1.\n");
+        return 1;
+  }
+My main commits and commit IDs;
+fd890b9 add sewer input and validation
+eb5a93a adding tests
