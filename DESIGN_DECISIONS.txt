@@ -1,0 +1,38 @@
+ICT 1202 / 1203 ST – COURSEWORK ONE
+GROUP G27 | CASE 17 | VERSION E
+DESIGN DECISION LOG
+
+Decision 1: Storage of money
+We chose: int.
+Alternative considered: float.
+Reason: All amounts are whole Uganda Shillings and the test-data sheet specifies whole shillings.
+
+Decision 2: Selection of water rate
+We chose: an else-if ladder.
+Alternative considered: separate independent if statements.
+Reason: Consumption is divided into ordered ranges. The else-if ladder selects exactly one band.
+
+Decision 3: Sewer surcharge decision
+We chose: if-else.
+Alternative considered: switch.
+Reason: The surcharge has two outcomes based on a yes/no value. If-else directly expresses this rule.
+
+Decision 4: Input validation
+We chose: relational operators and logical operators in if statements.
+Alternative considered: calculating before checking the inputs.
+Reason: The program must reject values outside the permitted ranges and must not print a bill for invalid input.
+
+Decision 5: Storing rates and limits
+We chose: named constants using #define.
+Alternative considered: writing numeric values directly in the calculations.
+Reason: Named constants make the rates and limits clear and easier to update.
+
+Decision 6: Repetition
+We chose: no loop for the required transaction.
+Alternative considered: while loop.
+Reason: Coursework One calculates one transaction and can be completed without loops. A loop is not required by this case.
+
+Decision 7: Receipt details
+We chose: display the consumption band and sewer connection status.
+Alternative considered: displaying only the total.
+Reason: The additional details help the landlord and tenant understand how the bill was calculated.
