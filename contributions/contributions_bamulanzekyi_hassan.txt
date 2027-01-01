@@ -1,0 +1,14 @@
+NAME: Bamulanzekyi Hassan
+REG NUMBER: VU-BSF-2607-1446-DAY
+ROLE: GROUP LEAEDER AND REPO MANAGER 
+WHAT I PRODUCED;
+		-REPO MANAGER AND GROUP LEADER
+		-CODE				
+		-DESIGN DECISION		
+		-INDIVIDUAL TEST		
+ My main commits and commit IDs;
+ 
+Initial commit 				  	   :7a892d8
+Create program structure and validate water input  :267f86d
+Added Design Decisions and edited ReadMe file	   :a674add
+Added individual tests 				   :b2f1cd1
