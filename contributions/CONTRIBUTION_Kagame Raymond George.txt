@@ -3,3 +3,4 @@ Reg. number:             VU-BCS-2607-4756-DAY
 Role:                    flowchart designer 
 What I produced:         I designed the flowchart.png in the "design" folder  
 My main commits (short commit IDs): 1de8734 Added flowchart
+                                    4dcb5a3 Removed Receipt ID
