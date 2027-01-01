@@ -6,9 +6,9 @@ Case 17, Version E: Power, Water and Solar Bills
 
 Repository: https://github.com/Bamulanzekyi-Hassan/ICT1202-CW1-G27.git
 
-Final tag: cw1-final
+Final tag: v1.0-final
 
-Commit ID: \[INSERT THE REAL 40-CHARACTER COMMIT ID]
+Commit ID: 53343b58b225d481c8a356c521080a48369d425c
 
 
 
